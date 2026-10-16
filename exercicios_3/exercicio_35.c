@@ -5,15 +5,12 @@
 
 #include <stdio.h>
 // Biblioteca de funções para testar e converter caracteres
-#include <ctype.h>
 
 int main (){
    char nota;
 
    printf("Digite a nota:\n");
    scanf("%c", &nota);
-
-   nota = toupper((unsigned char)nota);
 
    switch (nota)
    {
