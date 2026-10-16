@@ -4,7 +4,7 @@ Exercícios desenvolvidos em linguagem C para a disciplina de Algoritmos I do cu
 
 ### [Lista 0](./exercicios_0)
 
-Introduz os conceitos fundamentais de entrada e saída de dados em linguagem C, com foco nas funções printf() e scanf() da biblioteca <stdio.h>.
+Introduz os conceitos fundamentais de entrada e saída de dados, com foco nas funções printf() e scanf() da biblioteca <stdio.h>.
 
 Os exercícios envolvem:
 
@@ -16,7 +16,7 @@ Os exercícios envolvem:
 
 ### [Lista 1](./exercicios_1)
 
-Aprofunda os conceitos de entrada e saída de dados em linguagem C estabelecidos na lista anterior.
+Aprofunda os conceitos de entrada e saída de dados estabelecidos na lista anterior.
 
 Os exercícios envolvem:
 
@@ -25,7 +25,7 @@ Os exercícios envolvem:
 
 ### [Lista 2](./exercicios_2)
 
-Introduz os conceitos fundamentais de operadores relacionais e lógicos e das estruturas de decisão if, else e switch em linguagem C.
+Introduz os conceitos fundamentais de operadores relacionais e lógicos e das estruturas de decisão if, else e switch.
 
 Os exercícios envolvem:
 
@@ -38,22 +38,20 @@ Os exercícios envolvem:
 
 ### [Lista 3](./exercicios_3) e [Lista 4](./exercicios_4)
 
-Introduzem o uso da variável char e aprofundam os conceitos de operadores relacionais e lógicos e das estruturas de decisão if, else e switch em linguagem C estabelecidos na lista anterior.
+Introduzem o uso da variável char e aprofundam os conceitos de operadores relacionais e lógicos, assim como das estruturas de decisão if, else e switch estabelecidos na lista anterior.
 
 Os exercícios envolvem:
 
 - Declaração e uso de variáveis (char)
 - Especificadores de formato (%c)
-- Conversão de caracteres para caixa alta usando a função toupper() da biblioteca <ctype.h>
-- Estruturas de decisão if, else e switch
+- Estruturas de decisão (if, else, switch)
 
 ### [Lista 5](./exercicios_5)
 
-Aprofunda ainda mais os conceitos das estruturas de decisão if, else e switch exercitados nas listas anteriores, explorando o conceito de níveis de entradas e aninhamento de estruturas condicionais em linguagem C.
+Aprofunda ainda mais os conceitos das estruturas de decisão if, else e switch, explorando o conceito de níveis de entradas e aninhamento de estruturas condicionais.
 
 Os exercícios envolvem:
 
-- Estruturas de decisão if, else e switch
 - Modelagem de fluxos de decisão a partir de diferentes níveis de entradas
 - Desenvolvimento de soluções com estruturas condicionais aninhadas
 
@@ -67,4 +65,14 @@ Os exercícios envolvem:
 - Validação de entradas do usuário e tratamento de casos inválidos
 - Combinação de laços de repetição com estruturas de decisão (if, else, switch)
 - Modelagem de fluxos que exigem repetição com múltiplos níveis de entrada
+
+### [Lista 7](./exercicios_7)
+
+Aprofunda o conceito de laços de repetição com o uso de while e do-while e introduz o uso do for, explorando o conceito de aninhamento de laços de repetição.
+
+Os exercícios envolvem:
+
+- Estruturas de repetição (while, do-while, for)
+- Múltiplos níveis de aninhamento de laços de repetição
+
 
