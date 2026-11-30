@@ -77,7 +77,7 @@ Os exercícios envolvem:
 
 ### [Lista 10](./exercicios_10)
 
-Introduz o conceito de strings e manipulação manual de texto.
+Introduz o conceito de strings como vetores de caracteres terminados com '\0' e manipulação manual de texto sem o uso de funções prontas.
 
 Os exercícios envolvem:
 
