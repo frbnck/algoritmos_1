@@ -86,4 +86,5 @@ Os exercícios envolvem:
 - Contagem de caracteres sem usar strlen()
 - Normalização de maiúsculas/minúsculas usando aritmética de caracteres
 - Comparação de strings sem usar strcmp()
-- Conversão de inteiros (código ASCII) para caracteres 
+- Conversão de inteiros (código ASCII) para caracteres
+- Terminação de strings com '\0'
