@@ -13,7 +13,7 @@ int main(void) {
    printf("Digite o texto: \n");
    scanf("%[^\n]", texto);
 
-   int contador;;
+   int contador;
    for(contador = 0; texto[contador] != '\0'; contador++){
    }
 
