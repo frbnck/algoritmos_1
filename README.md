@@ -75,4 +75,16 @@ Os exercícios envolvem:
 - Estruturas de repetição (while, do-while, for)
 - Múltiplos níveis de aninhamento de laços de repetição
 
+### [Lista 10](./exercicios_10)
 
+Introduz o conceito de strings como vetores de caracteres terminados com '\0' e manipulação manual de texto sem o uso de funções prontas.
+
+Os exercícios envolvem:
+
+- Declaração de vetores de caracteres
+- Leitura de strings com scanf incluindo espaços
+- Contagem de caracteres sem usar strlen()
+- Normalização de maiúsculas/minúsculas usando aritmética de caracteres
+- Comparação de strings sem usar strcmp()
+- Conversão de inteiros (código ASCII) para caracteres
+- Terminação de strings com '\0'

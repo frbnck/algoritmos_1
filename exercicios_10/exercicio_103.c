@@ -17,7 +17,7 @@ int main(void) {
    scanf("%d", &N);
 
    int vetor_inteiros[N];
-   char vetor_string[N];
+   char vetor_string[N + 1];
 
    int i;
    for (i = 0; i < N; i++) {
@@ -27,6 +27,8 @@ int main(void) {
       // Converte inteiro em char e armazena no vetor de string
       vetor_string[i] = (char)vetor_inteiros[i];
    }
+
+   vetor_string[N] = '\0'; 
 
    printf("A string e:\n");
    printf("%s\n", vetor_string);

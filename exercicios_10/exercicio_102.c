@@ -4,9 +4,7 @@
    - Considere letras minúsculas e maiúsculas como sendo iguais.
    - Faça a verificação caractere por caractere, sem usar a função strcmp. */
 
-#include <stdint.h>
 #include <stdio.h>
-#include <string.h>
 
 int main(void) {
    char frase1[100];
