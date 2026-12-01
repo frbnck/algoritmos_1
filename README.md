@@ -41,7 +41,7 @@ Os exercícios envolvem:
 
 ### [Lista 2](./exercicios_2)
 
-Introduz os conceitos fundamentais de operadores relacionais e lógicos e das estruturas de decisão if, else e switch.
+Introduz os conceitos fundamentais de operadores relacionais e lógicos e das estruturas de decisão "if", "else" e "switch".
 
 Os exercícios envolvem:
 
@@ -54,7 +54,7 @@ Os exercícios envolvem:
 
 ### [Lista 3](./exercicios_3) e [Lista 4](./exercicios_4)
 
-Introduzem o uso da variável char e aprofundam os conceitos de operadores relacionais e lógicos, assim como das estruturas de decisão if, else e switch estabelecidos na lista anterior.
+Introduzem o uso da variável char e aprofundam os conceitos de operadores relacionais e lógicos, assim como das estruturas de decisão "if", "else" e "switch" estabelecidos na lista anterior.
 
 Os exercícios envolvem:
 
